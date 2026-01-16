@@ -1,0 +1,1 @@
+data\input.txt | Taille: 6809 | Modif: 2026-01-16T17:24:58+01:00

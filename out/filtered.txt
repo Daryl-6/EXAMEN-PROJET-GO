@@ -1,0 +1,7 @@
+		fmt.Println("\n=== MENU PRINCIPAL ===")
+		fmt.Println("1 - FileOps")
+		fmt.Println("2 - WebOps (Wikipedia)")
+		fmt.Println("3 - ProcOps (proccessus)")
+		fmt.Println("0 - Quitter")
+			fmt.Println("Fin du programme")
+			fmt.Println("Choix invalide")
